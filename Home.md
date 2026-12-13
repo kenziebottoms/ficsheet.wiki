@@ -2,6 +2,9 @@
 - [Vite](https://vite.dev/)
   - [Vitest](https://vitest.dev/)
 ### Client
+- [date-fns](https://date-fns.org/docs/Getting-Started)
+- [ESLint](https://eslint.org/docs/v9.x/)
+- [Lodash](https://lodash.com/docs)
 - [Material Icons](https://mui.com/material-ui/material-icons/)
 - [MUI X Charts](https://mui.com/x/react-charts/)
   - [Material 2 Style Guide: Data Visualization](https://m2.material.io/design/communication/data-visualization.html)
