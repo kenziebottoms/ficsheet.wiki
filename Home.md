@@ -13,6 +13,6 @@
 
 ### Server
 - [Express.js](https://expressjs.com/en/5x/guide/routing/)
+- [node-pg-migrate](https://salsita.github.io/node-pg-migrate/getting-started)
 - [Passport.js](https://www.passportjs.org/docs/)
 - [postgres.js](https://github.com/porsager/postgres)
-  - [node-pg-migrate](https://salsita.github.io/node-pg-migrate/getting-started)
